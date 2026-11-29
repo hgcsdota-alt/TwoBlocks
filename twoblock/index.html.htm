@@ -1,0 +1,447 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TwoBlocks — Приватный ванильный сервер Minecraft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="../css2?family=Press+Start+2P&family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="public/css/style.css?v=20261127_xmas2">
+  <link rel="icon" href="public/logo.png">
+</head>
+<body>
+  <div class="xmas-garland" aria-hidden="true">
+    <span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span>
+    <span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span>
+    <span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span>
+    <span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span>
+    <span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span><span class="xmas-bulb"></span>
+  </div>
+  <!-- BACKGROUND AUDIO -->
+  <audio id="ambientAudio" src="public/music.mp3" loop="" autoplay="" preload="auto"></audio>
+
+  <!-- MAIN SPLIT LAYOUT -->
+  <div class="twoblocks-main-layout">
+
+    <!-- ========================================== -->
+    <!-- LEFT COLUMN (BRAND LOGO, SOCIALS, TWITCH, RULES & COPY IP) -->
+    <!-- ========================================== -->
+    <aside class="layout-left">
+      <div class="left-main-stack">
+
+        <!-- 1. TwoBlocks Stone Logo Capsule with Drop Shadow -->
+        <div class="brand-logo-card" title="TwoBlocks Minecraft Server">
+          <img src="public/twoblocks-logo.png" alt="TWOBLOCKS" class="brand-logo-img">
+        </div>
+
+        <!-- 2. Two Circular Social Buttons: Telegram & Discord -->
+        <div class="social-circles-row">
+          <a href="https://t.me/+JSJefJd7Nsk3ZGYy" target="_blank" rel="noopener noreferrer" class="social-circle-btn tg-circle" title="Наш Telegram канал" aria-label="Telegram">
+            <svg viewbox="0 0 24 24" class="social-svg-icon" aria-hidden="true">
+              <path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path>
+            </svg>
+          </a>
+
+          <a href="https://discord.com/invite/a2x3BMTNd" target="_blank" rel="noopener noreferrer" class="social-circle-btn ds-circle" title="Наш Discord сервер" aria-label="Discord">
+            <svg viewbox="0 0 24 24" class="social-svg-icon" aria-hidden="true">
+              <path fill="currentColor" d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path>
+            </svg>
+          </a>
+        </div>
+
+        <!-- 3. Twitch Stream Player Capsule -->
+        <div class="twitch-capsule">
+          <div class="twitch-header">
+            <div class="twitch-header-left">
+              <span class="twitch-dot"></span>
+              <span class="twitch-channel-title">Twitch • twoblocks</span>
+            </div>
+            <a href="https://www.twitch.tv/twoblocks" target="_blank" rel="noopener noreferrer" class="twitch-link-badge">
+              Смотреть ↗
+            </a>
+          </div>
+          <div class="twitch-player-container" id="twitchPlayerContainer">
+            <!-- Dynamic Twitch Player iframe populated via JS -->
+          </div>
+        </div>
+
+        <!-- 4. Bottom Actions: Circular Rules Button + Adjacent Pill Copy IP Button + Music Toggle -->
+        <div class="bottom-actions-row">
+          <button type="button" class="action-circle-btn rules-circle-btn" id="openRulesBtn" title="Правила сервера" aria-label="Правила сервера">
+            <svg viewbox="0 0 24 24" class="action-icon-svg" aria-hidden="true">
+              <path fill="currentColor" d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10H7v-2h10v2zm0-4H7V7h10v2zm0 8H7v-2h7v2z"></path>
+            </svg>
+            <span class="btn-tooltip">Правила</span>
+          </button>
+
+          <button type="button" class="copy-ip-pill-btn" id="copyIpBtn" title="Нажмите, чтобы скопировать IP сервера">
+            <span class="copy-pill-icon">📋</span>
+            <span class="copy-pill-label" id="copyIpBtnText">Скопировать IP</span>
+          </button>
+
+          <button type="button" class="action-circle-btn music-circle-btn" id="musicToggleBtn" title="Музыка вкл/выкл" aria-label="Музыка">
+            <span id="musicBtnIcon">🎵</span>
+            <span class="btn-tooltip" id="musicBtnLabel">Музыка</span>
+          </button>
+        </div>
+
+      </div>
+    </aside>
+
+    <!-- ========================================== -->
+    <!-- RIGHT COLUMN (APPLICATION FORM - SCROLLABLE)-->
+    <!-- ========================================== -->
+    <main class="layout-right">
+      <div class="scrollable-form-container">
+
+        <!-- Hidden container for player list if needed by script -->
+        <div id="heroPlayerCount" style="display: none;"></div>
+        <div id="heroPlayersList" style="display: none;"></div>
+
+        <!-- STATUS SCREEN (Показывается если человек уже подал заявку с этого браузера) -->
+        <div id="statusContainer" class="glass-capsule status-box" style="display: none;">
+          <div class="status-badge-icon" id="statusIcon">⏳</div>
+          <h2 class="status-heading" id="statusTitle">Заявка на рассмотрении</h2>
+          <p class="status-desc" id="statusDesc">Ваша анкета находится на рассмотрении администрации. Ожидайте решения.</p>
+          <div class="status-nick-line" id="statusNickLine" style="display: none;"></div>
+        </div>
+
+        <!-- MAIN APPLICATION FORM -->
+        <div id="formMainCard">
+          <form id="applicationForm" novalidate="" style="display: flex; flex-direction: column; gap: 14px;">
+
+            <!-- Header Description Pill -->
+            <div class="glass-capsule form-title-capsule">
+              <div class="form-title-text">❄️ Заявка на сервер Два Блока 🎄</div>
+              <div class="form-sub-text">Заполните короткую анкету, чтобы получить доступ к серверу</div>
+            </div>
+
+            <!-- Field 1: Никнейм в Minecraft -->
+            <div class="glass-capsule qa-input-bar" id="row-nickname">
+              <div class="field-capsule-inner">
+                <div class="avatar-preview-badge" id="avatarPreview">Скин</div>
+                <input type="text" id="nickname" name="nickname" class="field-capsule-input" placeholder="1. Ваш никнейм в Minecraft" required="" autocomplete="off">
+              </div>
+            </div>
+
+            <!-- Field 2: Сколько тебе лет и как обращаться? -->
+            <div class="glass-capsule qa-input-bar" id="row-age">
+              <div class="field-capsule-inner">
+                <input type="text" id="ageAndName" name="ageAndName" class="field-capsule-input" placeholder="2. Сколько тебе лет и как обращаться?" required="">
+              </div>
+            </div>
+
+            <!-- Field 3: Сколько лет играешь в Minecraft? -->
+            <div class="glass-capsule qa-input-bar" id="row-years">
+              <div class="field-capsule-inner">
+                <input type="text" id="yearsPlaying" name="yearsPlaying" class="field-capsule-input" placeholder="3. Сколько лет играешь в Minecraft?" required="">
+              </div>
+            </div>
+
+            <!-- Field 4: Стиль игры (3 Square Cards in a row, matches the mockup!) -->
+            <div class="style-selector-row" id="row-styles">
+              <label class="style-select-card">
+                <input type="checkbox" name="gameStyles" value="Строительство">
+                <div class="style-card-icon">🏗️</div>
+                <div class="style-card-label">Строительство</div>
+              </label>
+
+              <label class="style-select-card">
+                <input type="checkbox" name="gameStyles" value="Выживание" checked="">
+                <div class="style-card-icon">⚔️</div>
+                <div class="style-card-label">Выживание</div>
+              </label>
+
+              <label class="style-select-card">
+                <input type="checkbox" name="gameStyles" value="Фермы">
+                <div class="style-card-icon">⚙️</div>
+                <div class="style-card-label">Фермы</div>
+              </label>
+            </div>
+
+            <!-- Field 5: Уровень игры (3-segment pill) -->
+            <div class="pill-options-group" id="row-level">
+              <label class="pill-option-btn">
+                <input type="radio" name="skillLevel" value="Новичок">
+                <span>🟢 Новичок</span>
+              </label>
+              <label class="pill-option-btn">
+                <input type="radio" name="skillLevel" value="Средний" checked="">
+                <span>🟡 Средний</span>
+              </label>
+              <label class="pill-option-btn">
+                <input type="radio" name="skillLevel" value="Продвинутый">
+                <span>🔴 Продвинутый</span>
+              </label>
+            </div>
+
+            <!-- Field 6: Чем планируешь заниматься? -->
+            <div class="glass-capsule textarea-capsule qa-textarea-bar" id="row-plans">
+              <textarea id="plansOnServer" name="plansOnServer" class="field-capsule-textarea" placeholder="6. Чем планируешь заниматься на сервере? (постройки, механизмы, торговля...)" required=""></textarea>
+            </div>
+
+            <!-- Field 7: Играть один или с друзьями? -->
+            <div class="glass-capsule textarea-capsule qa-textarea-bar" id="row-friends">
+              <textarea id="playStyleAndFriends" name="playStyleAndFriends" class="field-capsule-textarea" placeholder="7. Планируешь играть один или искать компанию? Есть ли друзья?" required=""></textarea>
+            </div>
+
+            <!-- Field 8: Время для сервера -->
+            <div class="glass-capsule qa-input-bar" id="row-time">
+              <div class="field-capsule-inner">
+                <input type="text" id="timeCommitment" name="timeCommitment" class="field-capsule-input" placeholder="8. Сколько времени готов уделять серверу? (например: 2-3 часа в день)" required="">
+              </div>
+            </div>
+
+            <!-- Field 9: Почему выбрал приватный ванильный сервер? -->
+            <div class="glass-capsule textarea-capsule qa-textarea-bar" id="row-why">
+              <textarea id="whyVanilla" name="whyVanilla" class="field-capsule-textarea" placeholder="9. Почему решил выбрать именно приватный ванильный сервер?" required=""></textarea>
+            </div>
+
+            <!-- Field 10: Что важно в сообществе? -->
+            <div class="glass-capsule textarea-capsule qa-textarea-bar" id="row-community">
+              <textarea id="communityImportance" name="communityImportance" class="field-capsule-textarea" placeholder="10. Что для тебя важно в сообществе? (доверие, совместные проекты...)" required=""></textarea>
+            </div>
+
+            <!-- Field 11: Согласие с правилами сервера (Обязательный чекбокс) -->
+            <div class="glass-capsule" id="row-rules">
+              <label class="rules-agree-checkbox-label" for="rulesAgreed">
+                <input type="checkbox" id="rulesAgreed" name="rulesAgreed" required="">
+                <span class="custom-checkbox-box"></span>
+                <span class="rules-agree-text">Прочитал(а) правила сервера и согласен(сна) соблюдать их</span>
+              </label>
+            </div>
+
+            <!-- Field 12: Голосовой чат и микрофон -->
+            <div class="glass-capsule" id="row-voice">
+              <div style="font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 10px;">12. Наличие микрофона (Simple Voice Chat):</div>
+              <div class="radio-options-vertical">
+                <label class="radio-item-pill">
+                  <input type="radio" name="microphone" value="Да, есть микрофон и хочу общаться в войсе" checked="">
+                  <span>Есть микрофон, хочу общаться в голосовом чате</span>
+                </label>
+                <label class="radio-item-pill">
+                  <input type="radio" name="microphone" value="Есть микрофон, но больше слушаю">
+                  <span>Есть микрофон, но чаще просто слушаю</span>
+                </label>
+                <label class="radio-item-pill">
+                  <input type="radio" name="microphone" value="Микрофона нет, общаюсь только в чате">
+                  <span>Микрофона нет, общаюсь текстом</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Submit Button Capsule -->
+            <button type="submit" class="submit-capsule-btn" id="submitBtn">
+              Отправить заявку на Два Блока
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- ========================================== -->
+  <!-- RULES MODAL DIALOG (OFFICIAL DETAILED RULES)-->
+  <!-- ========================================== -->
+  <div class="modal-overlay" id="rulesModal">
+    <div class="rules-modal-box">
+      <div class="rules-modal-header">
+        <h3 class="rules-modal-title">
+          <span>📜</span>
+          <span>ПРАВИЛА СЕРВЕРА MINECRAFT</span>
+        </h3>
+        <button type="button" class="rules-close-icon" id="closeRulesBtn" title="Закрыть">✕</button>
+      </div>
+
+      <div class="rules-modal-body">
+        <div style="background: rgba(255, 255, 255, 0.08); padding: 14px 18px; border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.15);">
+          <strong>Добро пожаловать на сервер!</strong><br>
+          Наша цель — создать комфортный игровой мир, где каждый может спокойно развиваться, строить, добывать ресурсы и взаимодействовать с другими игроками.<br>
+          Игра строится на честности, уважении и взаимных договорённостях. Незнание правил не освобождает от ответственности.
+        </div>
+
+        <!-- 1. Запрет на гриферство -->
+        <div>
+          <div class="rules-section-title">1. Запрет на гриферство</div>
+          <div class="rules-list">
+            <div class="rules-item"><strong>1.1.</strong> Запрещено уничтожать, ломать, портить или изменять постройки других игроков без их разрешения.</div>
+            <div class="rules-item"><strong>1.2.</strong> Запрещено забирать, перемещать или уничтожать чужие ресурсы, сундуки, механизмы и другие предметы.</div>
+            <div class="rules-item"><strong>1.3.</strong> Запрещено поджигать чужие постройки, устраивать взрывы, использовать лаву, воду и другие способы нанесения ущерба чужому имуществу.</div>
+            <div class="rules-item"><strong>1.4.</strong> Запрещено намеренно мешать развитию и игровому процессу других участников.</div>
+          </div>
+        </div>
+
+        <!-- 2. Личные территории и их защита -->
+        <div>
+          <div class="rules-section-title">2. Личные территории и их защита</div>
+          <div class="rules-list">
+            <div class="rules-item"><strong>2.1.</strong> Каждый игрок имеет право на личную территорию, которую он использует для строительства, развития и хранения ресурсов.</div>
+            <div class="rules-item"><strong>2.2.</strong> Территория считается занятой, если игрок начал её осваивать: построил сооружения, обустроил участок, обозначил границы или иным очевидным образом заявил о своих владениях.</div>
+            <div class="rules-item"><strong>2.3.</strong> Игрокам рекомендуется обозначать границы своих территорий и при необходимости сообщать об этом администрации.</div>
+            <div class="rules-item"><strong>2.4.</strong> Запрещено занимать, застраивать или присваивать уже освоенную другим игроком территорию без его согласия.</div>
+            <div class="rules-item"><strong>2.5.</strong> Запрещено копать ямы, прокладывать тоннели, устанавливать блоки и изменять ландшафт на чужой территории без разрешения владельца.</div>
+            <div class="rules-item"><strong>2.6.</strong> Запрещено портить территорию вокруг чужих построек, даже если сами постройки не затронуты.</div>
+            <div class="rules-item"><strong>2.7.</strong> Если игрок хочет расширить свою территорию, ему необходимо убедиться, что выбранный участок никем не занят.</div>
+            <div class="rules-item"><strong>2.8.</strong> Запрещено объявлять своей чрезмерно большую территорию, которую игрок фактически не осваивает и не использует. Нельзя занимать огромные участки исключительно для того, чтобы другие игроки не могли там строить, добывать ресурсы или развиваться.</div>
+            <div class="rules-item"><strong>2.9.</strong> Размер личной территории должен соответствовать реальным постройкам, хозяйству и планам развития игрока. В случае спора разумность занимаемой площади оценивает администрация.</div>
+            <div class="rules-item"><strong>2.10.</strong> Если территория давно заброшена или принадлежность участка вызывает споры, решение о возможности его использования принимает администрация.</div>
+            <div class="rules-item"><strong>2.11.</strong> В случае конфликта относительно границ владений администрация рассматривает ситуацию на основании построек, обозначенных границ, истории действий и других имеющихся доказательств.</div>
+          </div>
+        </div>
+
+        <!-- 3. Природные структуры и объекты мира -->
+        <div>
+          <div class="rules-section-title">3. Природные структуры и объекты мира</div>
+          <div class="rules-list">
+            <div class="rules-item"><strong>3.1.</strong> Запрещено присваивать себе целые природные структуры Minecraft, объявляя их личной собственностью только на основании того, что вы нашли их первым.</div>
+            <div class="rules-item"><strong>3.2.</strong> К таким структурам относятся деревни, храмы, аванпосты разбойников, древние города, крепости, бастионы, заброшенные шахты, лесные особняки, океанские монументы и другие сгенерированные объекты мира.</div>
+            <div class="rules-item"><strong>3.3.</strong> Запрещено полностью перекрывать доступ к природным структурам, устанавливать вокруг них ограждения или объявлять их закрытой территорией без согласования с администрацией.</div>
+            <div class="rules-item"><strong>3.4.</strong> Игрок может использовать отдельные постройки, помещения и участки структуры для личных нужд, если это не мешает другим игрокам и не нарушает правила.</div>
+            <div class="rules-item"><strong>3.5.</strong> Запрещено намеренно разрушать, портить или изменять природные структуры таким образом, чтобы лишить остальных игроков возможности ими пользоваться.</div>
+            <div class="rules-item"><strong>3.6.</strong> Найденные сундуки, добытые ресурсы и другие предметы не становятся автоматически собственностью нашедшего структуру игрока. Приоритет принадлежит тому, кто законно получил или добыл эти предметы, с учётом договорённостей и правил сервера.</div>
+            <div class="rules-item"><strong>3.7.</strong> Если игрок хочет сделать какую-либо структуру своей базой или обустроить её под личные нужды, необходимо согласовать это с администрацией.</div>
+          </div>
+        </div>
+
+        <!-- 4. Честная игра и запрет читов -->
+        <div>
+          <div class="rules-section-title">4. Честная игра и запрет читов</div>
+          <div class="rules-list">
+            <div class="rules-item"><strong>4.1.</strong> Запрещено использовать любые читы, сторонние программы, модификации и инструменты, дающие нечестное преимущество перед другими игроками.</div>
+            <div class="rules-item">
+              <strong>4.2.</strong> Категорически запрещено использование:
+              <ul class="rules-sub-list">
+                <li>X-Ray и любых способов просмотра руд сквозь блоки.</li>
+                <li>Автокликеров и автоматического выполнения действий.</li>
+                <li>Автопрыжков и автоматизации передвижения.</li>
+                <li>Макросов и скриптов для автоматического выполнения игровых действий.</li>
+                <li>Ускорения передвижения и других способов получения сверхъестественной скорости.</li>
+                <li>Fly, SpeedHack, KillAura и аналогичных читов.</li>
+                <li>Любых обходов стандартной игровой механики, позволяющих получать нечестное преимущество.</li>
+              </ul>
+            </div>
+            <div class="rules-item"><strong>4.3.</strong> Запрещено использовать баги, ошибки сервера и уязвимости игровых механик для получения выгоды.</div>
+            <div class="rules-item"><strong>4.4.</strong> Если вы обнаружили баг или подозрительную механику, сообщите администрации, а не используйте её в своих интересах.</div>
+            <div class="rules-item"><strong>4.5.</strong> Разрешённые модификации не должны давать игровых преимуществ или нарушать честность игрового процесса.</div>
+          </div>
+        </div>
+
+        <!-- 5. PvP и взаимодействие между игроками -->
+        <div>
+          <div class="rules-section-title">5. PvP и взаимодействие между игроками</div>
+          <div class="rules-list">
+            <div class="rules-item"><strong>5.1.</strong> PvP на сервере разрешено исключительно по взаимному согласию обеих сторон.</div>
+            <div class="rules-item"><strong>5.2.</strong> Перед началом боя оба игрока должны явно согласиться на PvP.</div>
+            <div class="rules-item"><strong>5.3.</strong> Запрещено нападать на игроков без их согласия, в том числе из засады, во время добычи ресурсов или возвращения домой.</div>
+            <div class="rules-item"><strong>5.4.</strong> Договорённости о PvP должны быть понятны обеим сторонам. Если согласие не было получено, бой считается нарушением правил.</div>
+          </div>
+        </div>
+
+        <!-- 6. Сделки, обмен и договорённости о ресурсах -->
+        <div>
+          <div class="rules-section-title">6. Сделки, обмен и договорённости о ресурсах</div>
+          <div class="rules-list">
+            <div class="rules-item"><strong>6.1.</strong> Все сделки, обмены, совместная добыча и передача ресурсов осуществляются исключительно по договорённости между игроками.</div>
+            <div class="rules-item">
+              <strong>6.2.</strong> До начала совместной добычи или передачи ресурсов необходимо заранее определить:
+              <ul class="rules-sub-list">
+                <li>Какие ресурсы добываются или передаются.</li>
+                <li>Кому и в каком количестве они принадлежат.</li>
+                <li>Как будет распределяться полученная добыча.</li>
+                <li>На каких условиях осуществляется сделка.</li>
+              </ul>
+            </div>
+            <div class="rules-item">
+              <strong>6.3.</strong> Для предотвращения споров рекомендуется фиксировать договорённости:
+              <ul class="rules-sub-list">
+                <li>Видео- или фотозаписью.</li>
+                <li>Перепиской в игровом чате или других согласованных средствах общения.</li>
+                <li>В присутствии администратора сервера.</li>
+              </ul>
+            </div>
+            <div class="rules-item"><strong>6.4.</strong> Если возник спор, администрация рассматривает имеющиеся доказательства и договорённости сторон.</div>
+            <div class="rules-item"><strong>6.5.</strong> Администрация не гарантирует возврат ресурсов, если игроки не смогли подтвердить условия своей сделки.</div>
+          </div>
+        </div>
+
+        <!-- 7. Ответственность и наказания -->
+        <div>
+          <div class="rules-section-title">7. Ответственность и наказания</div>
+          <div class="rules-list">
+            <div class="rules-item">
+              <strong>7.1.</strong> За нарушение правил администрация вправе применить следующие меры:
+              <ul class="rules-sub-list">
+                <li>Предупреждение.</li>
+                <li>Временное ограничение доступа к серверу.</li>
+                <li>Временную или постоянную блокировку.</li>
+                <li>Снятие незаконно полученных ресурсов и предметов.</li>
+                <li>Восстановление повреждённой территории за счёт нарушителя.</li>
+              </ul>
+            </div>
+            <div class="rules-item"><strong>7.2.</strong> Мера наказания определяется с учётом тяжести нарушения, обстоятельств и наличия доказательств.</div>
+            <div class="rules-item"><strong>7.3.</strong> Попытки скрыть нарушение, удалить следы или обойти наказание могут рассматриваться как дополнительные отягчающие обстоятельства.</div>
+            <div class="rules-item"><strong>7.4.</strong> Решения администрации по спорным ситуациям принимаются на основании доказательств, логов и обстоятельств произошедшего.</div>
+          </div>
+        </div>
+
+        <!-- 8. Развитие и дополнение правил -->
+        <div>
+          <div class="rules-section-title">8. Развитие и дополнение правил</div>
+          <div class="rules-list">
+            <div class="rules-item"><strong>8.1.</strong> Сервер развивается, поэтому правила могут дополняться и изменяться по мере появления новых игровых механик, ситуаций и потребностей сообщества.</div>
+            <div class="rules-item"><strong>8.2.</strong> Все изменения и дополнения будут публиковаться в доступном для игроков месте.</div>
+            <div class="rules-item"><strong>8.3.</strong> Каждый участник обязан следить за актуальной редакцией правил.</div>
+            <div class="rules-item"><strong>8.4.</strong> Если какая-либо ситуация ещё не описана в правилах, администрация оставляет за собой право рассмотреть её индивидуально, исходя из принципов честной игры и уважения к другим участникам.</div>
+          </div>
+        </div>
+
+        <!-- 9. Бан ворды (обязательно кликнуть по каждому) -->
+        <div id="rulesBanwordsSection">
+          <div class="rules-section-title">9. Бан ворды (запрещённые слова Twitch)</div>
+          <div class="rules-item" style="margin-bottom: 10px;">
+            На сервере проходят стримы на Twitch. <strong>Нажмите на каждое слово ниже</strong>, чтобы подтвердить, что вы обязуетесь не использовать их в чате и голосовом чате (иначе заявка не отправится):
+          </div>
+          <div class="banwords-grid" id="banwordsGrid">
+            <button type="button" class="banword-chip" data-bw="pidor">Пидор</button>
+            <button type="button" class="banword-chip" data-bw="pidoras">Пидорас</button>
+            <button type="button" class="banword-chip" data-bw="negr">Негр</button>
+            <button type="button" class="banword-chip" data-bw="gomik">Гомик</button>
+            <button type="button" class="banword-chip" data-bw="daun">Даун</button>
+            <button type="button" class="banword-chip" data-bw="koncha">Конча</button>
+            <button type="button" class="banword-chip" data-bw="simp">Симп</button>
+            <button type="button" class="banword-chip" data-bw="autist">Аутист</button>
+            <button type="button" class="banword-chip" data-bw="nigger">Ниггер</button>
+            <button type="button" class="banword-chip" data-bw="hach">Хач</button>
+            <button type="button" class="banword-chip" data-bw="churka">Чурка</button>
+            <button type="button" class="banword-chip" data-bw="devstvennik">Девственник</button>
+            <button type="button" class="banword-chip" data-bw="shlyuha">Шлюха</button>
+            <button type="button" class="banword-chip" data-bw="kukold">Куколд</button>
+          </div>
+          <div class="banwords-progress" id="banwordsProgress">Отмечено: 0 из 14</div>
+        </div>
+
+        <!-- ГЛАВНЫЙ ПРИНЦИП СЕРВЕРА -->
+        <div class="rules-principle-card">
+          <div class="rules-principle-title">💎 ГЛАВНЫЙ ПРИНЦИП СЕРВЕРА</div>
+          <div class="rules-principle-text">
+            «Играй честно, уважай чужой труд и не порть другим удовольствие от игры. Мы здесь собрались, чтобы играть и получать удовольствие, а не выяснять отношения из-за чужих построек и ресурсов.»
+          </div>
+          <div style="margin-top: 8px; font-weight: 700; color: #fff;">Приятной игры!</div>
+        </div>
+      </div>
+
+      <div class="rules-modal-footer">
+        <button type="button" class="rules-modal-btn-close" id="closeRulesBtnBottom">Понятно, закрыть правила</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="public/js/snow.js?v=20261127_xmas" defer=""></script>
+  <script src="../npm/%40supabase/supabase-js%402" defer=""></script>
+  <script type="module" src="public/js/app.js?v=20261127_xmas"></script>
+</body>
+</html>

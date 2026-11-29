@@ -1,0 +1,76 @@
+Uri: https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\npm\@supabase\supabase-js@2
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bCyC4E.ttf
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\s\outfit\v15\QGYyz_MVcBeNP4NjuGObqx1XmO1I4bCyC4E.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyC4E.ttf
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\s\outfit\v15\QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyC4E.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4e6yC4E.ttf
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\s\outfit\v15\QGYyz_MVcBeNP4NjuGObqx1XmO1I4e6yC4E.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4QK1C4E.ttf
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\s\outfit\v15\QGYyz_MVcBeNP4NjuGObqx1XmO1I4QK1C4E.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1C4E.ttf
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\s\outfit\v15\QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1C4E.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK0nS.ttf
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\s\pressstart2p\v16\e3t4euO8T-267oIAQAu6jDQyK0nS.ttf
+Content Type: font/ttf
+
+Uri: https://oneblock123.github.io/twoblock/
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\twoblock\index.htm
+Content Type: text/html
+
+Uri: https://oneblock123.github.io/twoblock/public/css/style.css?v=20261127_xmas2
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\twoblock\public\css\style.css
+Content Type: text/css
+
+Uri: https://oneblock123.github.io/twoblock/public/js/app.js?v=20261127_xmas
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\twoblock\public\js\app.js
+Content Type: application/javascript
+
+Uri: https://oneblock123.github.io/twoblock/public/js/snow.js?v=20261127_xmas
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\twoblock\public\js\snow.js
+Content Type: application/javascript
+
+Uri: https://oneblock123.github.io/twoblock/public/logo.png
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\twoblock\public\logo.png
+Content Type: image/png
+
+Uri: https://oneblock123.github.io/twoblock/public/music.mp3
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\twoblock\public\music.mp3
+Content Type: audio/mp3
+
+Uri: https://oneblock123.github.io/twoblock/public/twoblocks-logo.png
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\twoblock\public\twoblocks-logo.png
+Content Type: image/png
+
+Uri: https://oneblock123.github.io/twoblock/public/winter-bg.jpg?v=20261127_xmas
+File Name: C:\Downloaded Web Sites\oneblock123.github.io\twoblock\public\winter-bg.jpg
+Content Type: image/jpeg
+
